@@ -4,6 +4,7 @@
   "description": "Generate realistic mock data directly from TypeScript interfaces with customizable item counts.",
   "version": "0.0.1",
   "publisher": "alvrzan",
+  "icon": "images/icon.png",
   "license": "MIT",
   "repository": {
     "type": "git",
